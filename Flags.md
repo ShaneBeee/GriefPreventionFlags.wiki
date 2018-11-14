@@ -11,16 +11,16 @@ Whitelist certain commands to be used in an area
 Prevents players levels dropping when they die in this area
 
 #### EnterCommand:
-Runs a command when the player enters this area
+Runs a command when the player enters this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event)
 
 #### EnterMessage:
-Sends a message to the player when they enter this area
+Sends a message to the player when they enter this area (Variables: %owner% = Owner of claim in flag, %name% = player in event)
 
 #### ExitCommand:
-Runs a command when a player exits this area
+Runs a command when a player exits this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event)
 
 #### ExitMessage: 
-Sends a message to the player when they leave this area
+Sends a message to the player when they leave this area (Variables: %owner% = Owner of claim in flag, %name% = player in event)
 
 #### HealthRegen:
 Health is regenerated when the player is in this area
@@ -32,16 +32,16 @@ Health is regenerated when the player is in this area
 A player will keep their inventory if they die in this area
 
 #### NetherPortalConsoleCommand:
-Runs a console command when a player enters a nether portal in this area
+Executes console command when entering a Portal. Runs one or more console commands when a player steps through a nether portal in the flagged area. Use %name% or %uuid% placeholders to target the player stepping through the portal, and separate multiple command lines with semicolons [;]. If your in-game command entry box is too short for all your commands, consider backing-up your flags.yml file and then modifying it with a text editor to get more command lines in for a single portal, then using /GPFReload to load your edited file. Example usage: /SetFlag NetherPortalConsoleCommand tp %name% 0, 65, 0;xp 10L %name%
 
 #### NetherPortalPlayerCommand:
-Runs a player command when a player enters a nether portal in this area
+Executes player command when entering a Portal. Causes any players who walk into a nether portal in the area where the flag is applied to automatically run a command line instead of teleporting (it runs as the player, not as a console command). Helpful to give players a /home portal or random wilderness teleport portal, for example.
 
 #### NoChorusFruit:
 Prevents players from teleporting when they eat chorus fruit in this area
 
 #### NoCombatLoot:
-*info coming soon*
+Clears drops on entity death. When a mob (except for players) dies in an area with this flag active, no loot will drop. Using this, you can create combat challenges where players can keep their inventories and experience (with other flags above), but prevent players from abusing those flags to farm loot. Player death loot is controlled by the above KeepInventory flag.
 
 #### NoEnderPearl:
 Prevents players from teleporting when they throw an ender pearl in this area
@@ -53,7 +53,7 @@ Prevents all players from entering this area
 Blocks specific players from entering this area
 
 #### NoExpiration:
-*more info coming soon*
+Disables claim expiration.
 
 #### NoFlight:
 Prevents players from flying in this area
@@ -77,7 +77,7 @@ Prevents players from picking up items in this area
 Prevents leaves from decaying in this area
 
 #### NoLootProtection:
-*info coming soon*
+Disables loot protection on player death. Disables GriefPrevention's player death loot "anti-theft" feature in the flagged area, allowing any player to pick up the items a player drops when he or she dies in that area. Useful for competitive areas where loot can be a reward, like PvP arenas.
 
 #### NoMcMMODeathPenalty:
 Disables McMMO death penalty - cancels McMMODeathPenalties when a player dies in a flagged area.
