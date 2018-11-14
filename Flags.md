@@ -80,10 +80,10 @@ Prevents leaves from decaying in this area
 *info coming soon*
 
 #### NoMcMMODeathPenalty:
-*info coming soon*
+Disables McMMO death penalty - cancels McMMODeathPenalties when a player dies in a flagged area.
 
 #### NoMcMMOSkills:
-Prevents players from using their McMMo skills in this area
+Disables McMMO experience gaining in the claim. Prevents mcMMO skill usage (activated skills, secondary skills, disarms, etc) in the flagged area. You might use this to create PvE challenge areas or specialized PvP arenas where mcMMO won't give some players an advantage over others.
 
 #### NoMobDamage:
 Prevents mob damage in this area
@@ -101,7 +101,7 @@ Prevents players damaging pets in this area
 Prevents damaging players in this area
 
 #### NoWeatherChange:
-*info coming soon*
+Disables weather change - prevents weather from changing in a world, even by operators using commands. If you change your mind about the weather in a world, you have to first disable the flag, then change the weather, then re-enable the flag. You should use this only with /setserverflag or /setworldflag, because it has no effect on individual land claims or subdivisions. Note: If you lock the weather during a thunderstorm, it will never end. If you lock the weather when there is no thunder, a storm will never come.
 
 #### OwnerFly:
 Allows an owner of a claim to fly within their own claim
@@ -110,10 +110,10 @@ Allows an owner of a claim to fly within their own claim
 Allows owners of the claim and members with access trust or higher to fly within the claim
 
 #### RespawnLocation:
-*info coming soon*
+Sets spawn location for the claim (Useful for PvP arenas). Overrides the usual respawn rules to respawn the player in a specific location who dies in the flagged area. For example, consider respawning a player at the beginning of a parkour challenge or just outside a pvp arena. You may optionally specify pitch and yaw (facing direction) as well. Example usages: /SetFlag RespawnLocation world 112.5 68 265.5 or /SetFlag RespawnLocation world 112.5 68 265.5 90 45
 
 #### SpleefArena:
 *info coming soon*
 
 #### TrappedDestination:
-*info coming soon*
+Sets trapped destination for the claim (Useful for admin claims). Allows players to use GriefPrevention's /trapped command in administrative land claims by specifying where the player will go when he gets "unstuck". Ordinarily, administrative land claims don't allow players to use the command at all.
