@@ -13,11 +13,17 @@ Prevents players levels dropping when they die in this area
 #### EnterCommand:
 Runs a console command when the player enters this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;)
 
+#### EnterPlayerCommand: 
+The same as the EnterCommand flag, except this one will run commands from a player vs from console. (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;)
+
 #### EnterMessage:
 Sends a message to the player when they enter this area (Variables: %owner% = Owner of claim in flag, %name% = player in event)
 
 #### ExitCommand:
 Runs a console command when a player exits this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;)
+
+#### ExitPlayerCommand:
+Same as ExitCommand except this will run the command from player vs from console (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;)
 
 #### ExitMessage: 
 Sends a message to the player when they leave this area (Variables: %owner% = Owner of claim in flag, %name% = player in event)
