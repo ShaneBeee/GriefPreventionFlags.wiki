@@ -11,13 +11,13 @@ Whitelist certain commands to be used in an area
 Prevents players levels dropping when they die in this area
 
 #### EnterCommand:
-Runs a command when the player enters this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event)
+Runs a console command when the player enters this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;)
 
 #### EnterMessage:
 Sends a message to the player when they enter this area (Variables: %owner% = Owner of claim in flag, %name% = player in event)
 
 #### ExitCommand:
-Runs a command when a player exits this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event)
+Runs a console command when a player exits this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;)
 
 #### ExitMessage: 
 Sends a message to the player when they leave this area (Variables: %owner% = Owner of claim in flag, %name% = player in event)
