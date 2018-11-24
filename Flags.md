@@ -1,5 +1,5 @@
 #### AllowPVP:   
-Allows PVP in an area where otherwise is disabled (More info coming soon)
+If in the config "PvP Only In PvP-Flagged Claims" is set to true, PvP will be off in the world, and you can then add a flag to a claim to allow PvP in specific claims. There is also an optional message to be sent to players when they enter these claims (can be changed in the config)
 
 #### CommandBlackList:  
 Blacklist certain commands from being run in an area
