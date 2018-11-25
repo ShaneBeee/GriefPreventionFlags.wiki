@@ -115,6 +115,9 @@ Allows an owner of a claim to fly within their own claim
 #### OwnerMemberFly:
 Allows owners of the claim and members with access trust or higher to fly within the claim
 
+#### PlayerTime:
+You can set the time in a claim for a player. When the player enters, their time will be set to one of the 4 options. When they leave the claim, it will reset to match world time. [/setclaimflag playertime <day/noon/night/midnight>]
+
 #### PlayerWeather:
 You can set the weather a player will see when they enter a claim. This is client side and will not affect the rest of the world [/setclaimflag playerweather <sun/rain> (thunderstorms are not supported)
 
