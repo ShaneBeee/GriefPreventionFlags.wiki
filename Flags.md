@@ -89,7 +89,10 @@ Disables loot protection on player death. Disables GriefPrevention's player deat
 Disables McMMO death penalty - cancels McMMODeathPenalties when a player dies in a flagged area.
 
 #### NoMcMMOSkills:
-Disables McMMO experience gaining in the claim. Prevents mcMMO skill usage (activated skills, secondary skills, disarms, etc) in the flagged area. You might use this to create PvE challenge areas or specialized PvP arenas where mcMMO won't give some players an advantage over others.
+Prevents mcMMO skill usage (activated skills, secondary skills, disarms, etc) in the flagged area. You might use this to create PvE challenge areas or specialized PvP arenas where mcMMO won't give some players an advantage over others.
+
+#### NoMcMMoXPGain:
+Disables McMMO experience gaining in the claim.
 
 #### NoMobDamage:
 Prevents mob damage in this area
