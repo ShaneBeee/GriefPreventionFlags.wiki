@@ -61,6 +61,9 @@ Blocks specific players from entering this area
 #### NoExpiration:
 Disables claim expiration.
 
+#### NoFallDamage:
+Prevents players from taking fall damage in this area
+
 #### NoFlight:
 Prevents players from flying in this area
 
