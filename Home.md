@@ -1,3 +1,9 @@
-Welcome to the GriefPreventionFlags wiki!
+## Welcome to the GriefPreventionFlags wiki!
 
-More coming soon! Stay tuned!
+Check out the list of available [**FLAGS**](https://github.com/ShaneBeee/GriefPreventionFlags/wiki/Flags)
+
+See an example of the [**CONFIG**](https://github.com/ShaneBeee/GriefPreventionFlags/wiki/Config)
+
+You can also find a copy of the [**API**](https://github.com/ShaneBeee/GriefPreventionFlags/wiki/API)
+
+More coming soon!
