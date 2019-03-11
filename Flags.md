@@ -21,7 +21,7 @@ World Flags:
       - NETHER
 ```
 
-When a claim is deleted or a ChangeBiome flag is unset, the biome will revert back to it's previous state to make sure your world stays looking clean. This will prevent players from running around the world, claiming land, changing the biome, abandoning the claim, and making your world looking patchy. Just a side note, I didn't want to save a bunch of "previous" biomes in a config, so rather when the biome resets, it takes the biome from the block 2 north of the claim. So beware that this might sometimes still look a tiny bitch patchy depending on the boundaries of the claim.
+When a claim is deleted or a ChangeBiome flag is unset, the biome will revert back to it's previous state to make sure your world stays looking clean. This will prevent players from running around the world, claiming land, changing the biome, abandoning the claim, and making your world look patchy. Just a side note, I didn't want to save a bunch of "previous" biomes in a config, so rather when the biome resets, it takes the biome from the block 2 north of the claim. So beware that this might sometimes still look a tiny bit patchy depending on the boundaries of the claim.
 
 ### CommandBlackList:  
 Blacklist certain commands from being run in an area
