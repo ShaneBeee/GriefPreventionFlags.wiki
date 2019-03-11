@@ -1,6 +1,20 @@
 #### AllowPVP:   
 If in the config "PvP Only In PvP-Flagged Claims" is set to true, PvP will be off in the world, and you can then add a flag to a claim to allow PvP in specific claims. There is also an optional message to be sent to players when they enter these claims (can be changed in the config)
 
+#### ChangeBiome:
+You can now change the biome in claims. You can also give players permissions to set flags, and they can change the biomes in their own claims. 
+I added a list of blacklisted biomes to the config so you can stop players from using certain biomes. By default I added the mushroom island biomes because no monsters spawn on mushroom islands which could give the player a slight advantage. You can add more biomes to this list or you can remove the biomes. If you remove all of the biomes, make sure to add at least one like `null` or it'll reset with the defaults. You need to use the BukkitAPI names for biomes, which can be found here: [**1.12.2 or below**](https://shanebee.tk/docs/spigot/1.12.2/org/bukkit/block/Biome.html) and [**1.13.2+**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)
+Config Example (snipped out other config options just to show you how it looks)
+```yaml
+World Flags:
+  world:
+    Biomes:
+      Blacklist:
+      - MUSHROOM_FIELDS
+      - MUSHROOM_FIELD_SHORE
+      - NETHER
+```
+
 #### CommandBlackList:  
 Blacklist certain commands from being run in an area
 
