@@ -1,3 +1,5 @@
+## Config
+
 Default config example with notes
 
 ```yaml
