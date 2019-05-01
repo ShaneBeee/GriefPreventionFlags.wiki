@@ -35,19 +35,31 @@ Whitelist certain commands to be used in an area
 Prevents players levels dropping when they die in this area
 
 ### EnterCommand:
-Runs a console command when the player enters this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;)
+Runs a console command when the player enters this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;) (make sure to not have spaces after the semi colon)
+
+### EnterCommand-Owners:
+Runs a console command when the owner of this claim enters the claim (Variables: %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;) (make sure to not have spaces after the semi colon)
+
+### EnterCommand-Members:
+Runs a console command when a member of this claim enters the claim (Variables: %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;) (make sure to not have spaces after the semi colon)
 
 ### EnterPlayerCommand: 
-The same as the EnterCommand flag, except this one will run commands from a player vs from console. (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;)
+The same as the EnterCommand flag, except this one will run commands from a player vs from console. (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;) (make sure to not have spaces after the semi colon)
 
 ### EnterMessage:
 Sends a message to the player when they enter this area (Variables: %owner% = Owner of claim in flag, %name% = player in event)
 
 ### ExitCommand:
-Runs a console command when a player exits this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;)
+Runs a console command when a player exits this area (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;) (make sure to not have spaces after the semi colon)
+
+### ExitCommand-Owner:
+Runs a console command when the owner of this claim exits the claim (Variables: %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;) (make sure to not have spaces after the semi colon)
+
+### ExitCommand-Owner:
+Runs a console command when a member of this claim exits the claim (Variables: %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;) (make sure to not have spaces after the semi colon)
 
 ### ExitPlayerCommand:
-Same as ExitCommand except this will run the command from player vs from console (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;)
+Same as ExitCommand except this will run the command from player vs from console (Variables: %owner% = Owner of claim in flag, %name% = player in event, %uuid% = uuid of player in event) For multiple commands, separate with a semicolon (;) (make sure to not have spaces after the semi colon)
 
 ### ExitMessage: 
 Sends a message to the player when they leave this area (Variables: %owner% = Owner of claim in flag, %name% = player in event)
@@ -84,6 +96,9 @@ Blocks specific players from entering this area
 
 ### NoExpiration:
 Disables claim expiration.
+
+### NoExplosionDamage:
+Disables damage caused by explosions (ie: creepers & tnt)
 
 ### NoFallDamage:
 Prevents players from taking fall damage in this area
