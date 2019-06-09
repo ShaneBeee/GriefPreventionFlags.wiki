@@ -145,6 +145,9 @@ Prevents **ALL** mobs from spawning in this area, good or bad!
 ### NoMonsterSpawns:
 Prevents all bad mobs from spawning in this area
 
+### NoOpenDoors:
+Prevents players from opening doors/gates/trapdoors in a claim. This flag will follow GP's permissions, meaning an owner and a member with access trust or higher will be able to open doors.
+
 ### NoPetDamage:
 Prevents players damaging pets in this area
 
