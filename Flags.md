@@ -146,8 +146,11 @@ Prevents mob damage in this area
 Prevents **ALL** mobs from spawning in this area, good or bad!
 
 ### NoMobSpawnsType:
-Prevents **specific** types of mobs from spawning in this area. Can support multiple types. Must use [**Spigot EntityType enums**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html). To add multiple types, separate with a semi-color `;`   
-Example usage: `/setclaimflag NoMobSpawnsType creeper;cow;zombie;wandering_trader;phantom`
+Prevents **specific** types of mobs from spawning in this area. Can support multiple types.    
+Must use [**Spigot EntityType enums**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html).   
+To add multiple types, separate with a semi-color `;`   
+Example usage:   
+`/setclaimflag NoMobSpawnsType creeper;cow;zombie;wandering_trader;phantom`
 
 ### NoMonsterSpawns:
 Prevents all bad mobs from spawning in this area
