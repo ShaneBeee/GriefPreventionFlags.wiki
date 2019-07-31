@@ -115,6 +115,9 @@ Stop plants from growing (crops) and blocks from spreading (podzol, grass, seagr
 ### NoHunger:
 Prevents players from starving in this area
 
+### NoItemDamage:
+Prevents player's items from taking durability hits
+
 ### NoItemDrop:
 Prevents players from dropping items in this area
 
@@ -141,6 +144,10 @@ Prevents mob damage in this area
 
 ### NoMobSpawns:
 Prevents **ALL** mobs from spawning in this area, good or bad!
+
+### NoMobSpawnsType:
+Prevents **specific** types of mobs from spawning in this area. Can support multiple types. Must use [**Spigot EntityType enums**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html). To add multiple types, separate with a semi-color `;`   
+Example usage: `/setclaimflag NoMobSpawnsType creeper;cow;zombie;wandering_trader;phantom`
 
 ### NoMonsterSpawns:
 Prevents all bad mobs from spawning in this area
