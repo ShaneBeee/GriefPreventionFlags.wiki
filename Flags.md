@@ -148,7 +148,7 @@ Prevents **ALL** mobs from spawning in this area, good or bad!
 ### NoMobSpawnsType:
 Prevents **specific** types of mobs from spawning in this area. Can support multiple types.    
 Must use [**Spigot EntityType enums**](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html).   
-To add multiple types, separate with a semi-color `;`   
+To add multiple types, separate with a semi-colon `;`   
 Example usage:   
 `/setclaimflag NoMobSpawnsType creeper;cow;zombie;wandering_trader;phantom`
 
