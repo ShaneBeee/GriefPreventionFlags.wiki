@@ -140,7 +140,7 @@ Prevents mcMMO skill usage (activated skills, secondary skills, disarms, etc) in
 Disables McMMO experience gaining in the claim.
 
 ### NoMobDamage:
-Prevents mob damage in this area
+Prevents mob damage in this area. This does not affect players, this will only prevent entities damaging passive mobs. (ex: wolves cant hurt sheep)
 
 ### NoMobSpawns:
 Prevents **ALL** mobs from spawning in this area, good or bad!
