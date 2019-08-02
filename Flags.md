@@ -151,7 +151,7 @@ Must use [**Spigot EntityType enums**](https://hub.spigotmc.org/javadocs/spigot/
 To add multiple types, separate with a semi-colon `;`   
 Example usage:   
 `/setclaimflag NoMobSpawnsType creeper;cow;zombie;wandering_trader;phantom`   
-Permissions for this flag are per mob type
+Permissions for this flag are per mob type, examples:
 ```yaml
 - gpflags.nomobspawnstype.cow
 - gpflags.nomobspawnstype.sheep
