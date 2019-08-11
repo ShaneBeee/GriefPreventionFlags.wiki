@@ -103,6 +103,14 @@ Disables damage caused by explosions (ie: creepers & tnt)
 ### NoFallDamage:
 Prevents players from taking fall damage in this area
 
+### NoFireDamage
+Prevent fire from damaging blocks in this area  
+Requires `FireDamage` in the GP config to be enabled!
+
+### NoFireSpread 
+Prevent fire from spreading in this area   
+Requires `FireSpread` in the GP config to be enabled!
+
 ### NoFlight:
 Prevents players from flying in this area
 
@@ -114,6 +122,9 @@ Stop plants from growing (crops) and blocks from spreading (podzol, grass, seagr
 
 ### NoHunger:
 Prevents players from starving in this area
+
+### NoIceForm:
+Stops ice from forming in this area
 
 ### NoItemDamage:
 Prevents player's items from taking durability hits
@@ -173,6 +184,12 @@ Prevents damaging players in this area
 
 ### NoSnowForm:
 Prevents snow from forming in this area
+
+### NoVehicle:
+Stops players from placing vehicles (boats/minecarts) in claims
+
+### NoVineGrowth:
+Stops vines from growing in this area
 
 ### NoWeatherChange:
 Disables weather change - prevents weather from changing in a world, even by operators using commands. If you change your mind about the weather in a world, you have to first disable the flag, then change the weather, then re-enable the flag. You should use this only with /setserverflag or /setworldflag, because it has no effect on individual land claims or subdivisions. Note: If you lock the weather during a thunderstorm, it will never end. If you lock the weather when there is no thunder, a storm will never come.
