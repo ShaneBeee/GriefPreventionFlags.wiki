@@ -206,6 +206,9 @@ You can set the time in a claim for a player. When the player enters, their time
 ### PlayerWeather:
 You can set the weather a player will see when they enter a claim. This is client side and will not affect the rest of the world [/setclaimflag playerweather <sun/rain> (thunderstorms are not supported)
 
+### RaidMemberOnly:
+Prevent non-members of claims from triggering raids. (This may be a temporary flag if GP decides to put something directly in GP)
+
 ### RespawnLocation:
 Sets spawn location for the claim (Useful for PvP arenas). Overrides the usual respawn rules to respawn the player in a specific location who dies in the flagged area. For example, consider respawning a player at the beginning of a parkour challenge or just outside a pvp arena. You may optionally specify pitch and yaw (facing direction) as well. Example usages: /SetFlag RespawnLocation world 112.5 68 265.5 or /SetFlag RespawnLocation world 112.5 68 265.5 90 45
 
