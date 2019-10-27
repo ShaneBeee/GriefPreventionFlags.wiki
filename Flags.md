@@ -24,10 +24,12 @@ World Flags:
 When a claim is deleted or a ChangeBiome flag is unset, the biome will revert back to it's previous state to make sure your world stays looking clean. This will prevent players from running around the world, claiming land, changing the biome, abandoning the claim, and making your world look patchy. Just a side note, I didn't want to save a bunch of "previous" biomes in a config, so rather when the biome resets, it takes the biome from the block 2 north of the claim. So beware that this might sometimes still look a tiny bit patchy depending on the boundaries of the claim.
 
 ### CommandBlackList:  
-Blacklist commands. Prevents players from using any commands you list in the flagged area, unless they have the gpflags.bypass permission. Example usage: `/SetFlag CommandBlackList sethome;setwarp;kit`  
+Blacklist commands. Prevents players from using any commands you list in the flagged area, unless they have the gpflags.bypass permission.   
+Example usage: `/SetFlag CommandBlackList sethome;setwarp;kit`  
 
 ### CommandWhiteList:
-Whitelist commands. The flag prevents players from using any commands except those you list in the flagged area, unless they have the gpflags.bypass permission. `Example usage: /SetFlag CommandWhiteList tell;me;home`
+Whitelist commands. The flag prevents players from using any commands except those you list in the flagged area, unless they have the gpflags.bypass permission.   
+Example usage: `/SetFlag CommandWhiteList tell;me;home`
 
 ### KeepLevel:
 Prevents players levels dropping when they die in this area
