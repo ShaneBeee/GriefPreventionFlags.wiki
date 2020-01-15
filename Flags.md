@@ -180,7 +180,10 @@ Supports parameters (doors, trapdoors, gates), to use multiple parameters, separ
 Prevents players damaging pets in this area
 
 ### NoPlayerDamage:
-Prevents damaging players in this area
+Prevents players taking any damage in this area
+
+### NoPlayerDamageByMonster:
+Prevents players taking damage by monsters in this area
 
 ### NoSnowForm:
 Prevents snow from forming in this area
