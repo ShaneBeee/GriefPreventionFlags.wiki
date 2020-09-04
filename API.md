@@ -1,1 +1,1 @@
-You can find the GriefPrevention Flags API docs [**HERE**](https://shanebeestudios.tk/docs/plugins/GPFlags/)
+You can find the GriefPrevention Flags API docs [**HERE**](https://shanebeestudios.com/docs/plugins/GPFlags/)
