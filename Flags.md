@@ -210,6 +210,9 @@ You can set the time in a claim for a player. When the player enters, their time
 ### PlayerWeather:
 You can set the weather a player will see when they enter a claim. This is client side and will not affect the rest of the world [/setclaimflag playerweather <sun/rain> (thunderstorms are not supported)
 
+### ProtectNamedMobs:
+This will protect mobs which have a name (ie: using a name tag or via commands). Player's with container trust will still be able to harm/kill said mob, but visitors to your claim will not be able to harm them.   
+
 ### RaidMemberOnly:
 Prevent non-members of claims from triggering raids. (This may be a temporary flag if GP decides to put something directly in GP)
 
