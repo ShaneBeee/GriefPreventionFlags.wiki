@@ -86,6 +86,9 @@ Prevents players from teleporting when they eat chorus fruit in this area
 ### NoCombatLoot:
 Clears drops on entity death. When a mob (except for players) dies in an area with this flag active, no loot will drop. Using this, you can create combat challenges where players can keep their inventories and experience (with other flags above), but prevent players from abusing those flags to farm loot. Player death loot is controlled by the above KeepInventory flag.
 
+### NoElytra
+Prevents players from using elytra
+
 ### NoEnderPearl:
 Prevents players from teleporting when they throw an ender pearl in this area
 
@@ -170,8 +173,11 @@ Permissions for this flag are per mob type, examples:
 - gpflags.nomobspawnstype.* <-- wild card for all mob types
 ```
 
+### NoMonsters:
+Prevents all bad mobs from spawning in this area, and will also prevent them from entering the area. If they do, they will be removed.   
+
 ### NoMonsterSpawns:
-Prevents all bad mobs from spawning in this area
+Prevents all bad mobs from spawning in this area. If they spawn outside of the area, they will be able to walk in.
 
 ### NoOpenDoors:
 Prevents players from opening doors/gates/trapdoors in a claim. This flag will follow GP's permissions, meaning an owner and a member with access trust or higher will be able to open doors.   
